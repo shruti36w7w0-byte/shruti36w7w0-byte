@@ -1,0 +1,179 @@
+<svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Sunset Sky Gradient -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b194d"/>
+      <stop offset="35%" stop-color="#6b2c6f"/>
+      <stop offset="68%" stop-color="#c9525e"/>
+      <stop offset="100%" stop-color="#f28b50"/>
+    </linearGradient>
+
+    <!-- Sun Glow Gradient -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7d6" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#ffd180" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#ff8a65" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff8a65" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Animated Name Gradient -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#ffe4b5"/>
+      <stop offset="50%" stop-color="#ffd1dc"/>
+      <stop offset="75%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffe4b5"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Water Reflection Gradient -->
+    <linearGradient id="lakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e97f66" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7c3a6e" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#261740" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="300" rx="14"/>
+    </clipPath>
+
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1a0b2e" flood-opacity="0.65"/>
+    </filter>
+
+    <style>
+      .title-text {
+        font-family: 'Segoe UI', 'Trebuchet MS', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        animation: slideUpFade 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .sub-text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Segoe UI', monospace;
+        font-size: 19px;
+        font-weight: 600;
+        fill: #fff1e6;
+        letter-spacing: 0.6px;
+        animation: fadeIn 1.4s ease-out forwards;
+      }
+      .cursor {
+        fill: #ffd180;
+        animation: blink 1s step-end infinite;
+      }
+      .sun-pulse {
+        animation: pulse 4s ease-in-out infinite;
+        transform-origin: 625px 112px;
+      }
+      .star {
+        fill: #fff8e7;
+        animation: twinkle 3.2s ease-in-out infinite;
+      }
+      .star-delay {
+        fill: #ffe0b2;
+        animation: twinkle 4.5s ease-in-out infinite 1.2s;
+      }
+      .bird {
+        animation: drift 16s linear infinite;
+      }
+      @keyframes blink {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+      }
+      @keyframes slideUpFade {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.92; }
+        50% { transform: scale(1.08); opacity: 1; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.9; }
+      }
+      @keyframes drift {
+        0% { transform: translateX(-30px) translateY(0px); }
+        50% { transform: translateX(40px) translateY(-6px); }
+        100% { transform: translateX(-30px) translateY(0px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="900" height="300" fill="url(#skyGrad)"/>
+
+    <!-- Twinkling Stars -->
+    <circle class="star" cx="120" cy="34" r="1.4"/>
+    <circle class="star-delay" cx="215" cy="52" r="1.1"/>
+    <circle class="star" cx="340" cy="26" r="1.5"/>
+    <circle class="star-delay" cx="495" cy="40" r="1.2"/>
+    <circle class="star" cx="760" cy="32" r="1.4"/>
+    <circle class="star-delay" cx="820" cy="60" r="1.1"/>
+
+    <!-- Glowing Sun -->
+    <circle class="sun-pulse" cx="625" cy="112" r="78" fill="url(#sunGlow)"/>
+    <circle cx="625" cy="112" r="18" fill="#fff9e6"/>
+
+    <!-- Distant Birds -->
+    <g class="bird" stroke="#3b1d4a" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.65">
+      <path d="M520 65 Q525 60 530 65 Q535 60 540 65"/>
+      <path d="M548 56 Q552 52 556 56 Q560 52 564 56"/>
+    </g>
+
+    <!-- Far Mountains -->
+    <path d="M0 195 L95 140 L195 178 L310 128 L435 182 L550 132 L680 175 L790 136 L900 185 L900 300 L0 300 Z" fill="#6b3262" opacity="0.75"/>
+
+    <!-- Mid Mountains -->
+    <path d="M0 215 L140 165 L265 202 L390 160 L515 208 L645 168 L765 205 L900 170 L900 300 L0 300 Z" fill="#462252"/>
+
+    <!-- Calm Lake -->
+    <rect x="0" y="218" width="900" height="82" fill="url(#lakeGrad)"/>
+
+    <!-- Sun Reflection on Water -->
+    <ellipse cx="625" cy="240" rx="46" ry="6" fill="#ffd180" opacity="0.45">
+      <animate attributeName="rx" values="42;54;42" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="625" cy="256" rx="28" ry="4" fill="#ffe0b2" opacity="0.32">
+      <animate attributeName="rx" values="24;34;24" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Foreground Silhouette & Pine Trees (Left) -->
+    <path d="M0 232 Q180 218 330 250 L330 300 L0 300 Z" fill="#231238"/>
+    <g fill="#231238">
+      <polygon points="35,235 55,145 75,235"/>
+      <polygon points="30,205 55,130 80,205"/>
+      <polygon points="82,240 105,120 128,240"/>
+      <polygon points="75,200 105,105 135,200"/>
+      <polygon points="135,245 152,165 169,245"/>
+    </g>
+
+    <!-- Foreground Silhouette & Pine Trees (Right) -->
+    <path d="M580 255 Q740 220 900 232 L900 300 L580 300 Z" fill="#231238"/>
+    <g fill="#231238">
+      <polygon points="735,248 755,158 775,248"/>
+      <polygon points="780,242 806,115 832,242"/>
+      <polygon points="774,198 806,100 838,198"/>
+      <polygon points="838,240 862,140 886,240"/>
+    </g>
+
+    <!-- Bottom Dark Ground -->
+    <path d="M0 278 Q240 264 470 282 T900 274 L900 300 L0 300 Z" fill="#1a0d2b"/>
+
+    <!-- Animated Hero Text -->
+    <text x="450" y="108" text-anchor="middle" class="title-text" fill="url(#nameGrad)" filter="url(#textShadow)">
+      Hi, I'm Shruti
+    </text>
+
+    <text x="442" y="146" text-anchor="middle" class="sub-text" filter="url(#textShadow)">
+      Software Engineer &amp; Full-Stack Developer
+    </text>
+    <rect x="676" y="130" width="9" height="19" rx="2" class="cursor"/>
+  </g>
+</svg>
