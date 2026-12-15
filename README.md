@@ -3,7 +3,14 @@
 <!-- Animated Scenic Hero Banner -->
 <img src="./assets/header.svg" alt="Hi, I'm Shruti - Software Engineer & Full-Stack Developer" width="100%" />
 
-<br/><br/>
+<br/>
+
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/shruti36w7w0-byte">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=F28B50&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Shruti+%E2%80%94+Software+Engineer+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB;PHP+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+Angular+%E2%80%A2+Laravel+%E2%80%A2+Django;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript+%E2%80%A2+MySQL+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
 
 <!-- Profile Counter Badges -->
 <img src="https://komarev.com/ghpvc/?username=shruti36w7w0-byte&label=Visits&style=flat-square&color=brightgreen" alt="Profile Visits" />
@@ -49,6 +56,18 @@ I'm **Shruti**, a passionate **Software Engineer & Full-Stack Developer** 💻 w
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shruti36w7w0-byte&theme=radical&hide_border=false&border=30363d" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shruti36w7w0-byte&theme=radical&hide_border=false&border_color=30363d" alt="GitHub Streak" />
 
+</div>
+
+<br/>
+
+<h2 align="center">Contribution Snake 🐍</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shruti36w7w0-byte/shruti36w7w0-byte/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shruti36w7w0-byte/shruti36w7w0-byte/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shruti36w7w0-byte/shruti36w7w0-byte/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
